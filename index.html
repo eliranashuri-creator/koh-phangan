@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>קופנגן - מלונות נבחרים</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Secular+One&family=Assistant:wght@400;600;700&display=swap">
+<style>
+/* VOICE everyday: an honest island guide
+   IDEA a hand-painted bay poster from a Thai island ferry pier
+   PICTURE illustrated Thong Nai Pan Noi bay at the top, both hotels pinned on it
+   COLOUR deep lagoon teal ground band, sand, sunset coral accent
+   TYPE Secular One + Assistant
+   LAYOUT bay scene full width with title in the sky; hotels as two equal columns; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ec,#0d1c1f);--ink:light-dark(#122326,#eef3f0);--muted:light-dark(#4f6265,#a9bcbc);--card:light-dark(#ffffff,#132a2e);--line:light-dark(#e6dcc9,#24413f);--sea:#0f7c86;--deep:#0a4f58;--coral:#ec6a4c;--sand:#f1dcae}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,Arial,sans-serif;direction:rtl;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.notice{background:var(--deep);color:#e9f6f4;font-size:14px;padding-block:9px;text-align:center}
+.notice a{text-decoration:underline}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-family:"Secular One",Assistant,sans-serif;font-size:24px;color:var(--deep)}
+:root[data-theme=dark] .logo{color:var(--sand)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{color:var(--sand)}}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-weight:600;font-size:16px}
+nav a{text-decoration:none}
+.hero{position:relative;padding:0}
+.scene{position:relative;height:clamp(380px,52vw,560px);overflow:hidden;background:linear-gradient(#f9c98a,#fbe3c0 45%,#9fd6d3 46%)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.title{position:absolute;inset-inline-start:max(5vw,16px);top:clamp(22px,4vw,48px);max-width:560px;color:#14262a}
+h1{font-family:"Secular One",Assistant,sans-serif;font-weight:400;font-size:clamp(34px,5.4vw,56px);line-height:1.05;letter-spacing:-.01em;margin:0 0 10px}
+.title p{margin:0;font-size:clamp(16px,1.8vw,19px);max-width:440px}
+h2{font-family:"Secular One",Assistant,sans-serif;font-weight:400;font-size:clamp(28px,3.6vw,38px);line-height:1.1;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 26px;max-width:640px}
+.hotels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.hotel{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.art{height:170px;position:relative}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;inset-inline-start:16px;top:16px;background:var(--coral);color:#fff;font-weight:700;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px}
+.hb{padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.hb h3{font-family:"Secular One",Assistant,sans-serif;font-weight:400;font-size:26px;line-height:1.15;margin:0}
+.where{color:var(--muted);font-size:15px;margin:-6px 0 0}
+.hb ul{margin:0;padding-inline-start:20px}
+.hb li{margin-bottom:4px}
+.fit{background:color-mix(in srgb,var(--sea) 12%,transparent);border-radius:10px;padding:10px 14px;font-size:16px}
+.cta{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;font-size:17px}
+.btn:hover{filter:brightness(1.06)}
+.btn:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+.small{font-size:14px;color:var(--muted)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.how div{border-top:3px solid var(--sea);padding-top:12px}
+.how h3{margin:0 0 4px;font-size:19px}
+.how p{margin:0;color:var(--muted);font-size:16px}
+.disc{background:color-mix(in srgb,var(--sand) 45%,var(--bg));border-radius:16px;padding:22px 24px}
+.disc h2{font-size:26px}
+.disc p{margin:0 0 10px}
+footer{background:var(--deep);color:#dcefec;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:760px){.hotels,.how{grid-template-columns:minmax(0,1fr)}nav ul{gap:14px;font-size:15px}.title p{max-width:300px}}
+@media(prefers-reduced-motion:no-preference){.boat{animation:sail 14s ease-in-out infinite alternate}}
+@keyframes sail{from{transform:translateX(0)}to{transform:translateX(-60px)}}
+</style>
+</head>
+<body>
+
+<div class="notice band" style="padding-block:9px">האתר כולל קישורי שותפים. הזמנה דרכם לא עולה לכם יותר, ואנחנו עשויים לקבל עמלה. <a href="#disclosure">פרטים</a></div>
+
+<header class="band" style="padding-block:16px">
+  <nav class="wrap">
+    <div class="logo">קופנגן בקטנה</div>
+    <ul><li><a href="#hotels">מלונות</a></li><li><a href="#how">איך בחרנו</a></li><li><a href="#disclosure">גילוי נאות</a></li></ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="scene" id="scene" role="img" aria-label="איור של מפרץ טונג ניי פאן נוי בקופנגן"></div>
+  <div class="title">
+    <h1>שני מלונות שווים במפרץ השקט של קופנגן</h1>
+    <p>טונג ניי פאן נוי, בצפון-מזרח האי: חוף רך, מים רגועים והרחק מהמסיבות.</p>
+  </div>
+</section>
+
+<main>
+<section class="band" id="hotels">
+  <div class="wrap">
+    <h2>המלונות שבחרנו</h2>
+    <p class="lead">שני מלונות באותו מפרץ, שונים באופי. המחירים והזמינות מתעדכנים ישירות בבוקינג, שם מתבצעת ההזמנה.</p>
+    <div class="hotels" id="list"></div>
+  </div>
+</section>
+
+<section class="band" id="how" style="padding-top:0">
+  <div class="wrap">
+    <h2>איך בחרנו</h2>
+    <div class="how">
+      <div><h3>מפרץ אחד, שקט</h3><p>שני המלונות בטונג ניי פאן נוי, מרחק נסיעה מהמסיבות של האדרין.</p></div>
+      <div><h3>על החוף</h3><p>יוצאים מהחדר ישר לחול, בלי לחצות כביש.</p></div>
+      <div><h3>הזמנה בטוחה</h3><p>התשלום, הביטול והשירות מול בוקינג והמלון, לפי התנאים שמופיעים שם.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="disclosure" style="padding-top:0">
+  <div class="wrap disc">
+    <h2>גילוי נאות ופרטיות</h2>
+    <p>חלק מהקישורים באתר הם קישורי שותפים. אם תזמינו דרכם, אנחנו עשויים לקבל עמלה מהפלטפורמה. המחיר שלכם לא משתנה.</p>
+    <p>אנחנו לא סוכן נסיעות ולא מוכרים את החופשה. ההזמנה, התשלום, הביטולים וההחזרים הם בינכם לבין בוקינג והמלון, לפי התנאים שמוצגים בעת ההזמנה.</p>
+    <p>בלחיצה על קישור, בוקינג עשויה לשמור עוגייה כדי לזהות שהגעתם מאיתנו. האתר עצמו לא אוסף פרטים אישיים.</p>
+    <p class="small">המידע על המלונות נכון לזמן הכתיבה. כדאי לוודא פרטים, מחירים ותנאים בעמוד ההזמנה.</p>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:22px">
+  <div class="wrap"><span>קופנגן בקטנה - המלצות לינה בקופנגן</span><span>יצירת קשר: hello@example.com</span></div>
+</footer>
+
+<script>
+{
+/* === הגדרות שותפים: ממלאים אחרי ההרשמה ===
+   אפשרות א - בוקינג ישירות: bookingAid = המספר שבוקינג נותנת (aid)
+   אפשרות ב - דרך Awin: awinMid = מספר המפרסם של בוקינג ב-Awin, awinAffId = מספר השותף שלך
+   כל עוד ריק, הקישורים פותחים את עמוד המלון הרגיל בבוקינג (עובדים, בלי עמלה) */
+const AFF={bookingAid:'',awinMid:'',awinAffId:''};
+
+const HOTELS=[
+ {name:'Santhiya Koh Phangan Resort & Spa',he:'סנטיה',where:'טונג ניי פאן נוי, על הגבעה ועד החוף',
+  points:['אדריכלות עץ טיק תאילנדית מסורתית','ספא גדול ובריכות עם נוף למפרץ','חוף פרטי במפרץ שקט'],
+  fit:'מתאים לזוגות שרוצים אווירה תאילנדית מפנקת ונוף.',
+  url:'https://www.booking.com/hotel/th/santhiya-resort-and-spa.html',tone:['#c98a4b','#8a5426']},
+ {name:'Anantara Rasananda Koh Phangan Villas',he:'אננטרה רסננדה',where:'טונג ניי פאן נוי, ממש על החוף',
+  points:['וילות עם בריכה פרטית','מלון יוקרה מרשת אננטרה','ארוחות וספא בתוך המתחם'],
+  fit:'מתאים לירח דבש ולמי שרוצה פרטיות מלאה.',
+  url:'https://www.booking.com/hotel/th/rasananda.html',tone:['#2aa39b','#0a5f63']}
+];
+
+const link=u=>{
+  if(AFF.awinMid&&AFF.awinAffId) return 'https://www.awin1.com/cread.php?awinmid='+encodeURIComponent(AFF.awinMid)+'&awinaffid='+encodeURIComponent(AFF.awinAffId)+'&ued='+encodeURIComponent(u);
+  if(AFF.bookingAid) return u+'?aid='+encodeURIComponent(AFF.bookingAid);
+  return u;
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const art=(t,i)=>`<svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+ <defs><linearGradient id="sk${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t[0]}"/><stop offset="1" stop-color="#f7e0b8"/></linearGradient></defs>
+ <rect width="400" height="170" fill="url(#sk${i})"/>
+ <circle cx="${i?300:110}" cy="70" r="30" fill="#fff3d6" opacity=".9"/>
+ <path d="M0 110 Q100 70 200 100 T400 92 V170 H0Z" fill="${t[1]}" opacity=".85"/>
+ <rect y="128" width="400" height="42" fill="#1f8a8f"/>
+ <path d="M0 132 Q50 126 100 132 T200 132 T300 132 T400 132" stroke="#bfe7e3" stroke-width="2" fill="none" opacity=".7"/>
+ ${i?'<rect x="150" y="96" width="100" height="26" rx="3" fill="#f6efe2"/><rect x="150" y="90" width="100" height="8" fill="#5b3a22"/><rect x="160" y="122" width="80" height="6" fill="#7fd3d0"/>'
+    :'<path d="M140 120 L170 92 L200 120Z" fill="#6b3f1f"/><rect x="148" y="112" width="44" height="14" fill="#a8703f"/><path d="M215 120 L240 98 L265 120Z" fill="#6b3f1f"/><rect x="222" y="113" width="36" height="12" fill="#a8703f"/>'}
+ <path d="M330 128 C328 100 336 80 346 66" stroke="#4a2e18" stroke-width="5" fill="none"/>
+ <g fill="#2f6b3a"><path d="M346 66 q-28 -6 -40 10 q22 -4 40 -10Z"/><path d="M346 66 q22 -18 40 -8 q-22 0 -40 8Z"/><path d="M346 66 q-4 -24 10 -34 q-4 20 -10 34Z"/></g>
+</svg>`;
+
+document.getElementById('list').innerHTML=HOTELS.map((h,i)=>`<article class="hotel">
+ <div class="art">${art(h.tone,i)}<span class="pin">${i+1}</span></div>
+ <div class="hb"><h3>${esc(h.he)}<br><span style="font-family:Assistant;font-size:17px;font-weight:600">${esc(h.name)}</span></h3>
+ <p class="where">${esc(h.where)}</p>
+ <ul>${h.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+ <div class="fit">${esc(h.fit)}</div>
+ <div class="cta"><a class="btn" href="${esc(link(h.url))}" rel="sponsored nofollow noopener" target="_blank">לבדיקת מחירים וזמינות</a><span class="small">הזמנה מתבצעת בבוקינג</span></div></div>
+</article>`).join('');
+
+/* bay scene */
+const s=document.getElementById('scene');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;const sea=H*0.62;const bx=W*0.5;
+ let palms='';let r=7;const rnd=()=>(r=r*16807%2147483647)/2147483647;
+ for(let k=0;k<9;k++){const x=W*0.08+rnd()*W*0.84,h=40+rnd()*50,y=sea+H*0.17+rnd()*10;palms+=`<g transform="translate(${x},${y})"><path d="M0 0 C-3 ${-h*.5} 4 ${-h*.8} 8 ${-h}" stroke="#3d2814" stroke-width="4" fill="none"/><g fill="#24603a" transform="translate(8,${-h})"><path d="M0 0q-26-4-36 10q20-4 36-10Z"/><path d="M0 0q22-16 38-6q-20 0-38 6Z"/><path d="M0 0q-6-22 8-30q-4 18-8 30Z"/><path d="M0 0q16 2 24 18q-14-10-24-18Z"/></g></g>`}
+ const pinA=[W*0.3,sea+H*0.13],pinB=[W*0.66,sea+H*0.12];
+ const pin=(p,n)=>`<g transform="translate(${p[0]},${p[1]})"><path d="M0 0 C-14 -16 -14 -34 0 -38 C14 -34 14 -16 0 0Z" fill="#ec6a4c"/><circle cy="-25" r="9" fill="#fff"/><text y="-21" text-anchor="middle" font-size="13" font-weight="700" fill="#ec6a4c" font-family="Assistant">${n}</text></g>`;
+ s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">
+ <circle cx="${W*0.18}" cy="${sea-H*0.06}" r="${H*0.12}" fill="#fff1d4" opacity=".9"/>
+ <path d="M0 ${sea} L0 ${sea-H*0.18} C${W*0.12} ${sea-H*0.32} ${W*0.28} ${sea-H*0.2} ${W*0.36} ${sea-H*0.1} L${W*0.36} ${sea}Z" fill="#5f9a6a"/>
+ <path d="M${W} ${sea} L${W} ${sea-H*0.3} C${W*0.86} ${sea-H*0.42} ${W*0.72} ${sea-H*0.2} ${W*0.62} ${sea-H*0.08} L${W*0.62} ${sea}Z" fill="#3f7d53"/>
+ <path d="M${W*0.28} ${sea} C${W*0.4} ${sea-H*0.07} ${W*0.55} ${sea-H*0.06} ${W*0.7} ${sea}Z" fill="#79ad74" opacity=".8"/>
+ <rect y="${sea}" width="${W}" height="${H-sea}" fill="#1f8a8f"/>
+ <path d="M0 ${sea+H*0.2} C${W*0.25} ${sea+H*0.12} ${W*0.75} ${sea+H*0.12} ${W} ${sea+H*0.2} V${H} H0Z" fill="#f1dcae"/>
+ <path d="M0 ${sea+H*0.2} C${W*0.25} ${sea+H*0.12} ${W*0.75} ${sea+H*0.12} ${W} ${sea+H*0.2}" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+ <g class="boat"><g transform="translate(${W*0.8},${sea+H*0.07})"><path d="M-34 0 H34 L24 12 H-24Z" fill="#7a4a24"/><path d="M-30 0 Q-40 -10 -44 -14" stroke="#ec6a4c" stroke-width="3" fill="none"/><rect x="-10" y="-14" width="22" height="14" fill="#f6efe2"/></g></g>
+ ${palms}${pin(pinA,1)}${pin(pinB,2)}</svg>`;};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+
+</body>
+</html>
